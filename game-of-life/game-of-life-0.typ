@@ -57,4 +57,24 @@
   == Self-replicating machines?
   Since some structures are capable of acting as true factories for other complex structures, why couldn't there be a structure capable of producing a copy of itself?
 
+  We call any (finite) pattern that copies itself after some period, a *replicator*. John von Neumann, another brillant mathematician, described what replicators needed to exist: a recipe, i.e. a description of themselves, and a machine (known as the constructor) capable of reading that description and constructing the pattern from it. The description acts both as instructions and passive data, avoiding infinite regress (since the machine doesn't need to contain a full picture of itself, only a recipe).\
+  Does this description of cell division remind you of a key concept in biology? Yes, indeed: this split between the constructor and the receipe is the same as that between DNA and the ribosome. Von Neumann had predicted this behavior, which is at the origin of life, long before the discovery of DNA's role by biologists#footnote[No hard feelings, it's wonderful to see all the scientific disciplines come together and build on one another.]!
+
+  However, the thing is, I've been selling you a pipe dream with my little animations from the very beginning, and you're probably expecting to see an example of a replicator right below this paragraph. Well... as of today, we don't know of any elementary replicators. But we know they exist #footnote[We even have explicit constructions, often gigantic ones that my little homemade GIFs couldn't possibly handle.]! But, how do we know that? The answer is: *universal computation*.
+
+  == Universal computation?
+  Just like in my #link("../p-np/p-np-0.html")[blog post on P vs NP], exploring a topic like this would require me to provide a formal definition of Turing machines and other mathematical and computer science concepts that can quickly seem too abstract. So I'll try to keep it simple without getting into math.
+
+  A *computation* is a task that can be performed by a machine by mechanically following a series of steps. A machine has a specific task to perform: for example, a calculator performs calculations, and a CD player plays CDs. These machines follow a list of instructions (called an algorithm) and each machine has its own list of instructions that it is capable of reading, and thus using to perform a computation. If you want your calculator to be able to play music, you must redesign the machine for that task. *Universal computation* is the surprising discovery that a single machine can do every job of this kind. You don't need to rebuild the machine, you only need to give the right instructions for a specific task.
+
+  This concept is abstract in mathematical terms#footnote[Turing formalized it in a famous paper that laid the foundation for theoretical computer science, hence the term (universal) _Turing machine_.], but every day you use a concrete example of a universal computing machine (I bet you're reading this on a computer or a phone).
+
+  Within two weeks of Conway's discovery, both Conway's team and a group from MIT (involving Gosper) showed that the Game of Life has the power of a universal (Turing) machine, i.e. the *Game of Life is universal*. It can be viewed as a computer in an abstract sense. In practice, the computations are performed differently than on your computer, which uses transistors, but these concepts can be wired. For every concept in a computer, there is an object in the Game of Life that plays the same role: a bit (a 0 or 1) is just a glider present or absent at a given moment (like a transistor that is either on or off); the computer clock is just glider gun (a pattern that emits a glider every fixed number of steps, like a clock); the logic gates (`AND`, `OR`, `XOR`, etc.) are just the collisions between gliders but arranged so that the outcome depends on which gliders arrived; etc.
+
+  Anything your computer can do, the Game of Life can. Calculate $2+2$ in the Game of Life? It's possible. Play Minecraft in the Game of Life? Of course. Play the Game of Life... in the Game of Life#footnote[I can only recommend this great #link("https://blog.amandaghassaei.com/2020/05/01/the-recursive-universe/")[blog post by Amanda Ghassaei]!]? Oh my...
+
+  #figure(caption: [_OTCA metapixel_, constructed by Brice Due, video by Phillip Bradbury.], image("gol.gif", width: 50%, height: 50%))
+
+  = Can I ask a question?
+
 ])
